@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snap Champion - Photo Contest Platform</title>
-    <meta name="description" content="Join the ultimate photo contest platform. Participate in skill-based competitions, vote on amazing photos, and win incredible prizes with Snap Champion.">
-    <meta name="keywords" content="photo contest, photography competition, photo voting, prize contests, photography platform">
+    <title>Snap Champion - The Ultimate Photo Contest Platform</title>
+    <meta name="description" content="Join Snap Champion, the premier photography contest platform. Compete in skill-based challenges, vote on stunning photography, and win massive prizes.">
+    <meta name="keywords" content="photo contest, photography competition, win prizes, photography platform, snap champion">
     
-    <!-- Open Graph Meta Tags -->
+    <!-- Open Graph -->
     <meta property="og:title" content="Snap Champion - Photo Contest Platform">
-    <meta property="og:description" content="Join the ultimate photo contest platform. Participate in skill-based competitions and win prizes.">
+    <meta property="og:description" content="Participate in photography contests and win real prizes.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://snapchampion.com">
-    <meta property="og:image" content="https://snapchampion.com/assets/og-image.jpg">
+    <meta property="og:image" content="assets/og-image.png">
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -20,112 +20,84 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
     
-    <!-- Font Awesome -->
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="assets/logo.png" alt="Snap Champion" class="logo-img">
-                <span class="logo-text">Snap Champion</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#features" class="nav-link">Features</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#how-it-works" class="nav-link">How It Works</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contests" class="nav-link">Contests</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="nav-buttons">
-                <a href="#download" class="btn btn-outline">Download App</a>
-                <a href="#login" class="btn btn-primary">Get Started</a>
-            </div>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="nav-logo">
+            <img src="assets/logo.png" alt="Snap Champion" class="logo-img">
+            <span class="logo-text">Snap Champion</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#contests" class="nav-link">Contests</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="#download" class="btn btn-primary">Download App</a>
+        </div>
+        <div class="hamburger" style="display: none; cursor: pointer; font-size: 1.5rem; color: #fff;">
+            <i class="fas fa-bars"></i>
         </div>
     </nav>
 
+
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-container">
+        <img src="assets/hero-bg.png" alt="" class="hero-background-img">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
             <div class="hero-content">
-                <div class="hero-text">
+                <div class="hero-text" data-reveal>
                     <h1 class="hero-title">
-                        Capture. Compete. 
+                        Capture. Compete.<br>
                         <span class="gradient-text">Win Big.</span>
                     </h1>
                     <p class="hero-description">
-                        Join the ultimate photo contest platform where your photography skills can win you incredible prizes. Participate in skill-based competitions, vote on amazing photos, and earn real rewards.
+                        The ultimate platform for photographers to showcase their talent. Participate in skill-based contests, vote on excellence, and earn real rewards.
                     </p>
                     <div class="hero-buttons">
-                        <a href="#download" class="btn btn-primary btn-large">
-                            <i class="fas fa-download"></i>
-                            Download App
+                        <a href="#download" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            Get Started
                         </a>
-                        <a href="#how-it-works" class="btn btn-outline btn-large">
-                            <i class="fas fa-play"></i>
-                            Watch Demo
+                        <a href="#contests" class="btn btn-outline">
+                            Browse Contests
                         </a>
                     </div>
                     <div class="hero-stats">
                         <div class="stat">
                             <span class="stat-number">50K+</span>
-                            <span class="stat-label">Active Users</span>
+                            <span class="stat-label">Creators</span>
                         </div>
                         <div class="stat">
                             <span class="stat-number">$2M+</span>
-                            <span class="stat-label">Prizes Awarded</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">10K+</span>
-                            <span class="stat-label">Contests</span>
+                            <span class="stat-label">Awarded</span>
                         </div>
                     </div>
                 </div>
-                <div class="hero-image">
+                <div class="hero-image" data-reveal>
                     <div class="phone-mockup">
                         <div class="phone-screen">
-                            <div class="app-interface">
-                                <div class="app-header">
-                                    <div class="app-title">Snap Champion</div>
-                                    <div class="app-status">Live Contest</div>
+                            <!-- In-app preview simplified for mockup -->
+                            <div style="padding: 2rem; color: #fff;">
+                                <div style="font-weight: 800; margin-bottom: 2rem;">Snap Champion</div>
+                                <div class="glass" style="padding: 1rem; border-radius: 12px; margin-bottom: 1rem;">
+                                    <div style="font-size: 0.8rem; opacity: 0.6;">Live Contest</div>
+                                    <div style="font-weight: 600;">Golden Hour</div>
                                 </div>
-                                <div class="contest-card">
-                                    <div class="contest-image"></div>
-                                    <div class="contest-info">
-                                        <h3>Nature Photography</h3>
-                                        <p>Prize: $500</p>
-                                        <div class="contest-timer">2 days left</div>
-                                    </div>
-                                </div>
-                                <div class="submission-grid">
-                                    <div class="submission-item"></div>
-                                    <div class="submission-item"></div>
-                                    <div class="submission-item"></div>
-                                    <div class="submission-item"></div>
+                                <div class="glass" style="padding: 1rem; border-radius: 12px;">
+                                    <div style="font-size: 0.8rem; opacity: 0.6;">Win Prize</div>
+                                    <div style="font-weight: 600; color: #10b981;">$1,000</div>
                                 </div>
                             </div>
                         </div>
@@ -133,126 +105,30 @@
                 </div>
             </div>
         </div>
-        <div class="hero-background">
-            <div class="gradient-orb orb-1"></div>
-            <div class="gradient-orb orb-2"></div>
-            <div class="gradient-orb orb-3"></div>
-        </div>
     </section>
 
     <!-- Features Section -->
     <section id="features" class="features">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Why Choose Snap Champion?</h2>
-                <p class="section-description">
-                    Experience the most comprehensive photo contest platform with cutting-edge features designed for photographers of all levels.
-                </p>
+            <div class="section-header" data-reveal>
+                <h2 class="section-title">Built for <span class="gradient-text">Excellence</span></h2>
+                <p class="section-description">Experience photography competitions like never before with our cutting-edge features.</p>
             </div>
             <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                    <h3 class="feature-title">Skill-Based Contests</h3>
-                    <p class="feature-description">
-                        Participate in fair, skill-based competitions where your photography talent determines the winner, not luck.
-                    </p>
+                <div class="feature-card glass" data-reveal>
+                    <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>Skill Based</h3>
+                    <p>Fair competitions where quality and creativity lead the way to victory.</p>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-dollar-sign"></i>
-                    </div>
-                    <h3 class="feature-title">Real Cash Prizes</h3>
-                    <p class="feature-description">
-                        Win real money, gift cards, and physical prizes. Our contests offer substantial rewards for talented photographers.
-                    </p>
+                <div class="feature-card glass" data-reveal>
+                    <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Secure Payouts</h3>
+                    <p>Instant and secure payments directly to your account with bank-level encryption.</p>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="feature-title">Community Voting</h3>
-                    <p class="feature-description">
-                        Fair voting system where the community decides winners based on photo quality and creativity.
-                    </p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <h3 class="feature-title">Mobile First</h3>
-                    <p class="feature-description">
-                        Seamless mobile experience with instant photo upload, real-time voting, and push notifications.
-                    </p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3 class="feature-title">Secure Payments</h3>
-                    <p class="feature-description">
-                        Bank-level security with Stripe integration. Your payments and prizes are always protected.
-                    </p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3 class="feature-title">Track Progress</h3>
-                    <p class="feature-description">
-                        Monitor your contest performance, track earnings, and build your photography portfolio.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How It Works Section -->
-    <section id="how-it-works" class="how-it-works">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">How It Works</h2>
-                <p class="section-description">
-                    Get started in minutes and start winning prizes with your photography skills.
-                </p>
-            </div>
-            <div class="steps-container">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Download & Sign Up</h3>
-                        <p class="step-description">
-                            Download the Snap Champion app and create your account in seconds. Connect with Google or Facebook for quick setup.
-                        </p>
-                    </div>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Browse Contests</h3>
-                        <p class="step-description">
-                            Explore active photo contests, check prize amounts, and find competitions that match your photography style.
-                        </p>
-                    </div>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Submit Your Photo</h3>
-                        <p class="step-description">
-                            Upload your best photo, add a title and description, and pay the small entry fee to participate.
-                        </p>
-                    </div>
-                </div>
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <div class="step-content">
-                        <h3 class="step-title">Vote & Win</h3>
-                        <p class="step-description">
-                            Vote on other submissions and watch the community vote on yours. Winners are determined by the most votes!
-                        </p>
-                    </div>
+                <div class="feature-card glass" data-reveal>
+                    <div class="feature-icon"><i class="fas fa-users-viewfinder"></i></div>
+                    <h3>Global Community</h3>
+                    <p>Connect with millions of photographers worldwide and get inspired.</p>
                 </div>
             </div>
         </div>
@@ -261,142 +137,63 @@
     <!-- Contests Section -->
     <section id="contests" class="contests">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured Contests</h2>
-                <p class="section-description">
-                    Join these exciting photo contests and showcase your photography skills.
-                </p>
+            <div class="section-header" data-reveal>
+                <h2 class="section-title">Active <span class="gradient-text-alt">Contests</span></h2>
+                <p class="section-description">Join our featured challenges and start your journey to becoming a champion.</p>
             </div>
             <div class="contests-grid">
-                <div class="contest-card">
-                    <div class="contest-image">
+                <!-- Nature Contest -->
+                <div class="contest-card glass" data-reveal>
+                    <div class="contest-image-box">
+                        <img src="assets/contest-nature.png" alt="Nature" class="contest-img">
                         <div class="contest-overlay">
-                            <span class="contest-status active">Active</span>
+                            <span class="badge active">Active</span>
                         </div>
                     </div>
                     <div class="contest-content">
-                        <h3 class="contest-title">Nature Photography Challenge</h3>
-                        <p class="contest-description">Capture the beauty of nature in its purest form</p>
+                        <h3>Wild & Free</h3>
+                        <p>Showcase the raw beauty of the natural world.</p>
                         <div class="contest-prize">
-                            <span class="prize-amount">$500</span>
-                            <span class="prize-type">Cash Prize</span>
+                            <span class="prize-val">$500</span>
+                            <span class="prize-type">Grand Prize</span>
                         </div>
-                        <div class="contest-meta">
-                            <div class="contest-participants">
-                                <i class="fas fa-users"></i>
-                                <span>1,234 participants</span>
-                            </div>
-                            <div class="contest-time">
-                                <i class="fas fa-clock"></i>
-                                <span>2 days left</span>
-                            </div>
-                        </div>
-                        <a href="#join" class="btn btn-primary btn-small">Join Contest</a>
+                        <a href="#" class="btn btn-primary" style="width: 100%; justify-content: center;">Enter Now</a>
                     </div>
                 </div>
-                <div class="contest-card">
-                    <div class="contest-image">
+                <!-- Urban Contest -->
+                <div class="contest-card glass" data-reveal>
+                    <div class="contest-image-box">
+                        <img src="assets/contest-urban.png" alt="Urban" class="contest-img">
                         <div class="contest-overlay">
-                            <span class="contest-status voting">Voting</span>
+                            <span class="badge voting">Voting</span>
                         </div>
                     </div>
                     <div class="contest-content">
-                        <h3 class="contest-title">Urban Street Photography</h3>
-                        <p class="contest-description">Document city life and urban landscapes</p>
+                        <h3>City Pulse</h3>
+                        <p>Capture the rhythmic life of the urban concrete jungle.</p>
                         <div class="contest-prize">
-                            <span class="prize-amount">$300</span>
+                            <span class="prize-val">$300</span>
                             <span class="prize-type">Gift Card</span>
                         </div>
-                        <div class="contest-meta">
-                            <div class="contest-participants">
-                                <i class="fas fa-users"></i>
-                                <span>856 participants</span>
-                            </div>
-                            <div class="contest-time">
-                                <i class="fas fa-clock"></i>
-                                <span>5 days left</span>
-                            </div>
-                        </div>
-                        <a href="#vote" class="btn btn-outline btn-small">Vote Now</a>
+                        <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center;">Vote Now</a>
                     </div>
                 </div>
-                <div class="contest-card">
-                    <div class="contest-image">
+                <!-- Portrait Contest -->
+                <div class="contest-card glass" data-reveal>
+                    <div class="contest-image-box">
+                        <img src="assets/contest-portrait.png" alt="Portrait" class="contest-img">
                         <div class="contest-overlay">
-                            <span class="contest-status upcoming">Upcoming</span>
+                            <span class="badge upcoming">Soon</span>
                         </div>
                     </div>
                     <div class="contest-content">
-                        <h3 class="contest-title">Portrait Mastery</h3>
-                        <p class="contest-description">Showcase your portrait photography skills</p>
+                        <h3>Human Soul</h3>
+                        <p>The art of capturing emotion and character in portraits.</p>
                         <div class="contest-prize">
-                            <span class="prize-amount">$750</span>
-                            <span class="prize-type">Cash Prize</span>
+                            <span class="prize-val">$750</span>
+                            <span class="prize-type">Equipment</span>
                         </div>
-                        <div class="contest-meta">
-                            <div class="contest-participants">
-                                <i class="fas fa-users"></i>
-                                <span>Starts in 3 days</span>
-                            </div>
-                            <div class="contest-time">
-                                <i class="fas fa-clock"></i>
-                                <span>7 days duration</span>
-                            </div>
-                        </div>
-                        <a href="#notify" class="btn btn-outline btn-small">Get Notified</a>
-                    </div>
-                </div>
-            </div>
-            <div class="contests-cta">
-                <a href="#all-contests" class="btn btn-primary btn-large">View All Contests</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2 class="section-title">About Snap Champion</h2>
-                    <p class="about-description">
-                        Snap Champion is the world's leading photo contest platform, connecting talented photographers with exciting competitions and real prizes. Founded in 2023, we've created a fair, transparent, and rewarding ecosystem for photography enthusiasts worldwide.
-                    </p>
-                    <div class="about-features">
-                        <div class="about-feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Fair voting system</span>
-                        </div>
-                        <div class="about-feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Secure payments</span>
-                        </div>
-                        <div class="about-feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Global community</span>
-                        </div>
-                        <div class="about-feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>24/7 support</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">50K+</div>
-                        <div class="stat-label">Active Photographers</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">$2M+</div>
-                        <div class="stat-label">Prizes Distributed</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">10K+</div>
-                        <div class="stat-label">Contests Completed</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">4.9/5</div>
-                        <div class="stat-label">User Rating</div>
+                        <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center; opacity: 0.5; pointer-events: none;">Opening Soon</a>
                     </div>
                 </div>
             </div>
@@ -404,97 +201,20 @@
     </section>
 
     <!-- Download Section -->
-    <section id="download" class="download">
+    <section id="download" class="features" style="background: var(--bg-card);">
         <div class="container">
-            <div class="download-content">
-                <div class="download-text">
-                    <h2 class="section-title">Ready to Start Winning?</h2>
-                    <p class="section-description">
-                        Download Snap Champion today and join thousands of photographers competing for amazing prizes.
-                    </p>
-                    <div class="download-buttons">
-                        <a href="#app-store" class="download-btn">
-                            <img src="assets/app-store-badge.png" alt="Download on App Store">
-                        </a>
-                        <a href="#google-play" class="download-btn">
-                            <img src="assets/google-play-badge.png" alt="Get it on Google Play">
-                        </a>
+            <div class="hero-content">
+                <div data-reveal>
+                    <h2 class="section-title">Ready to <span class="gradient-text">Dominate?</span></h2>
+                    <p class="hero-description">Download the app today and join the world's most competitive photography community.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="#" class="download-btn"><img src="assets/app-store-badge.png" alt="App Store" style="height: 48px;"></a>
+                        <a href="#" class="download-btn"><img src="assets/google-play-badge.png" alt="Play Store" style="height: 48px;"></a>
                     </div>
                 </div>
-                <div class="download-image">
-                    <div class="phone-showcase">
-                        <div class="phone-frame">
-                            <div class="phone-screen">
-                                <div class="app-preview">
-                                    <div class="preview-header">Snap Champion</div>
-                                    <div class="preview-contests">
-                                        <div class="preview-contest"></div>
-                                        <div class="preview-contest"></div>
-                                        <div class="preview-contest"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div style="text-align: center;" data-reveal>
+                    <img src="assets/logo.png" alt="Logo" style="width: 200px; filter: drop-shadow(0 0 30px rgba(99, 102, 241, 0.4));">
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get in Touch</h2>
-                <p class="section-description">
-                    Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
-                </p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Email Us</h3>
-                            <p>support@snapchampion.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Call Us</h3>
-                            <p>+1 (555) 123-4567</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Visit Us</h3>
-                            <p>123 Photography St, Creative City, CC 12345</p>
-                        </div>
-                    </div>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
-                </form>
             </div>
         </div>
     </section>
@@ -503,71 +223,44 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <img src="assets/logo.png" alt="Snap Champion" class="logo-img">
+                <div class="footer-info">
+                    <div class="nav-logo" style="margin-bottom: 1.5rem;">
+                        <img src="assets/logo.png" alt="Logo" class="logo-img">
                         <span class="logo-text">Snap Champion</span>
                     </div>
-                    <p class="footer-description">
-                        The ultimate photo contest platform for photographers worldwide. Compete, vote, and win amazing prizes.
-                    </p>
-                    <div class="social-links">
-                        <a href="#facebook" class="social-link">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#twitter" class="social-link">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="#instagram" class="social-link">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#linkedin" class="social-link">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </div>
+                    <p class="footer-text">Elevating photography through competition and community since 2023.</p>
                 </div>
-                <div class="footer-section">
-                    <h3 class="footer-title">Platform</h3>
+                <div>
+                    <h4 class="footer-title">Platform</h4>
                     <ul class="footer-links">
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#contests">Contests</a></li>
-                        <li><a href="#how-it-works">How It Works</a></li>
-                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#features" class="footer-link">Features</a></li>
+                        <li><a href="#contests" class="footer-link">Contests</a></li>
+                        <li><a href="#" class="footer-link">Leaderboard</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h3 class="footer-title">Support</h3>
+                <div>
+                    <h4 class="footer-title">Company</h4>
                     <ul class="footer-links">
-                        <li><a href="#help">Help Center</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                        <li><a href="#community">Community</a></li>
+                        <li><a href="#about" class="footer-link">About Us</a></li>
+                        <li><a href="#" class="footer-link">Careers</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h3 class="footer-title">Legal</h3>
+                <div>
+                    <h4 class="footer-title">Legal</h4>
                     <ul class="footer-links">
-                        <li><a href="#privacy">Privacy Policy</a></li>
-                        <li><a href="#terms">Terms of Service</a></li>
-                        <li><a href="#cookies">Cookie Policy</a></li>
-                        <li><a href="#refund">Refund Policy</a></li>
+                        <li><a href="#" class="footer-link">Privacy</a></li>
+                        <li><a href="#" class="footer-link">Terms</a></li>
+                        <li><a href="#" class="footer-link">Rules</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <div class="footer-copyright">
-                    <p>&copy; 2024 Snap Champion. All rights reserved.</p>
-                </div>
-                <div class="footer-links-bottom">
-                    <a href="#privacy">Privacy</a>
-                    <a href="#terms">Terms</a>
-                    <a href="#cookies">Cookies</a>
-                </div>
+            <div style="text-align: center; color: var(--text-dim); font-size: 0.8rem; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+                &copy; 2024 Snap Champion. All rights reserved.
             </div>
         </div>
     </footer>
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
